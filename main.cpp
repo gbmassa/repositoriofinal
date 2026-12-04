@@ -13,5 +13,7 @@ int main() {
 	
 	fprintf(f,"Olá");
 	
+	printf("Obrigado por utilizar o programa");
+	
 	return 0;
 }
